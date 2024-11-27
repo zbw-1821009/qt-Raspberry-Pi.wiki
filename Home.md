@@ -107,9 +107,9 @@ source ~/catkin_ws/devel/setup.bash
 ### 修复代码无法找到头文件的问题
 如果代码提示头文件无法找到，删除 `.vscode/c_cpp_properties.json` 文件后重启 VSCode 即可。
 
-## Terminator 终端管理器
+## 4. Terminator 终端管理器
 
-### 4. 安装 Terminator
+### 安装 Terminator
 ```bash
 sudo apt install terminator
 ```
