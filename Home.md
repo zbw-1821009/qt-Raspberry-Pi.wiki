@@ -6,7 +6,7 @@
 
 
 
-## 安装ros：
+###  安装ros：
 
 [机器人操作系统ROS的安装心得以及rosdep问题的处理_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1aP41137k9/?spm_id_from=333.1007.top_right_bar_window_history.content.click&vd_source=a96192589d92f9a7add9510be4b7d687) 
 
@@ -17,9 +17,19 @@
 `roscore`
 
 
+***
+
 **官方软件安装地址：**
 
 https://index.ros.org/packages/
 
 ![image](https://github.com/user-attachments/assets/7afd91dc-52fd-4cf6-a812-b5a18f372df3)
 
+`sudo apt install ros-noetic-软件名`
+安装后运行
+
+例：  
+
+`sudo apt install ros-noetic-turtlesim`
+
+`rosrun turtlesim turtlesim_node`
