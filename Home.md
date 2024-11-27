@@ -96,7 +96,7 @@ source ~/catkin_ws/devel/setup.bash
 
 ## 3. 使用 VSCode
 ### 安装  
-官网下载安装后，安装ros插件
+官网下载安装后，安装ros插件，并将 ~/catkin_ws文件夹添加到工作区
 ### 编译项目
 按下 `Ctrl + Shift + B`，选择 `catkin_make.build` 编译。  
 若需修改快捷键，可编辑 `tasks.json` 文件，确保如下设置：
