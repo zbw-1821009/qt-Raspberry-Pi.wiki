@@ -6,20 +6,21 @@
 
 
 
-###  安装ros：
+ ###  安装ros：
 
 [机器人操作系统ROS的安装心得以及rosdep问题的处理_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1aP41137k9/?spm_id_from=333.1007.top_right_bar_window_history.content.click&vd_source=a96192589d92f9a7add9510be4b7d687) 
 
  http://wiki.ros.org/noetic/Installation/Ubuntu
 
-1.5步骤结束后运行 启动ros核心
+上述网址中1.5步骤结束后，运行 启动ros核心查看是否安装成功
 
-`roscore`
+`roscore`  
+
 
 
 ***
-
-**官方软件安装地址：**
+## 软件安装
+> 1.  官方软件安装地址：
 
 https://index.ros.org/packages/
 
@@ -33,3 +34,5 @@ https://index.ros.org/packages/
 `sudo apt install ros-noetic-turtlesim`
 
 `rosrun turtlesim turtlesim_node`
+
+> 2. 从gihub上安装软件
